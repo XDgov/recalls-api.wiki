@@ -7,3 +7,5 @@ This wiki page will serve as a brain dump/documentation hub for the recalls API 
 * Recalls API rake program: https://github.com/GSA/recalls_api/blob/808a1a680d8a35050de2e67e530e4d3b25c1d941/lib/tasks/recalls.rake
 * GSA Recalls API: https://github.com/GSA/recalls_api
 * cloud.gov cloud hosting service for project: https://login.fr.cloud.gov/
+* Example call to get all CPSC recalls since a specific date:
+https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallDateStart=1995-01-01
